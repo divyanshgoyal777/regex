@@ -29,5 +29,11 @@ const createIterator = (array) => {
         done: true,
       };
     },
+
+    spread() {
+      const arr = items.slice(index, items.length);
+      index += items.length - index;
+      return arr;
+    },
   };
 };
